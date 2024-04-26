@@ -12,7 +12,7 @@
 [package]
 edition = "2021"
 name = "mls-rs-codec"
-version = "0.5.1"
+version = "0.5.3"
 description = "TLS codec and MLS specific encoding used by mls-rs"
 homepage = "https://github.com/awslabs/mls-rs"
 keywords = [
@@ -23,7 +23,7 @@ license = "Apache-2.0 OR MIT"
 repository = "https://github.com/awslabs/mls-rs"
 
 [dependencies.mls-rs-codec-derive]
-version = "0.1.0"
+version = "0.1.1"
 
 [dependencies.thiserror]
 version = "1.0.40"
