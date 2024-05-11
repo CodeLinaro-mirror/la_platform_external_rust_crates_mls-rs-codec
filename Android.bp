@@ -31,6 +31,7 @@ rust_library {
         "preallocate",
         "std",
     ],
+    cfgs: ["mls_build_async"],
     rustlibs: ["libthiserror"],
     proc_macros: ["libmls_rs_codec_derive"],
     apex_available: [
